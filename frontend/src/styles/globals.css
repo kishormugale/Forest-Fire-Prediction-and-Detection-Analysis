@@ -1,0 +1,101 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-forest-dark: #0f1a12;
+  --color-fire-orange: #FF6B35;
+  --color-ember-red: #E63946;
+  --color-safe-green: #52B788;
+  --color-smoke-gray: #A8B5A2;
+  --color-text-primary: #FFFFFF;
+  --color-text-secondary: #D1D5DB;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+  background-color: var(--color-forest-dark);
+  color: var(--color-text-primary);
+  font-family: 'Inter', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  height: 100%;
+}
+
+/* Glassmorphism card */
+.glass-card {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.glass-card:hover {
+  border-color: rgba(255, 107, 53, 0.5);
+  box-shadow: 0 8px 32px rgba(255, 107, 53, 0.2);
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 107, 53, 0.4);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 107, 53, 0.7);
+}
+
+/* Risk level badge colors */
+.risk-no-risk    { background-color: #52B788; color: #0f1a12; }
+.risk-low        { background-color: #A8D8A8; color: #0f1a12; }
+.risk-moderate   { background-color: #FF9F1C; color: #0f1a12; }
+.risk-high       { background-color: #FF6B35; color: #ffffff; }
+.risk-extreme    { background-color: #E63946; color: #ffffff; }
+
+/* Severity colors */
+.severity-info     { color: #A8B5A2; }
+.severity-warning  { color: #FF6B35; }
+.severity-critical { color: #E63946; }
+
+/* Utility: fire glow effect */
+.fire-glow {
+  box-shadow: 0 0 20px rgba(255, 107, 53, 0.4);
+}
+
+/* Leaflet map dark theme override */
+.leaflet-container {
+  background: #1a2e1e;
+  border-radius: 12px;
+}
+
+/* Recharts dark theme text */
+.recharts-text {
+  fill: #D1D5DB;
+}
+
+.recharts-cartesian-axis-tick-value {
+  fill: #A8B5A2;
+}
